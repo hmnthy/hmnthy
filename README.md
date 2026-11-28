@@ -91,7 +91,7 @@ Each group separates what I have **used in projects and work** from what I was *
 
 ---
 
-## How I work with AI coding agents in 2026
+## How I work with AI coding agents in 2026?
 
 I use Claude Code as a pair programmer and treat its setup as engineering work: the agent gets
 written context, its output goes through the same gates as mine, and I approve every decision
