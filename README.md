@@ -91,6 +91,28 @@ Each group separates what I have **used in projects and work** from what I was *
 
 ---
 
+## How I work with AI coding agents in 2026
+
+I use Claude Code as a pair programmer and treat its setup as engineering work: the agent gets
+written context, its output goes through the same gates as mine, and I approve every decision
+and every commit.
+
+- **Context, not one long prompt.** A project `CLAUDE.md` with absolute rules and a map of
+  scoped docs (architecture, data model, design system, git workflow), plus rules that load only
+  when the agent touches a matching part of the code.
+- **Subagents and skills for repeatable work.** Specialised subagents (code reviewer, QA tester,
+  consistency auditor, UX reviewer with real screenshots, researcher with cited sources) and
+  skills for recurring workflows: `/checkpoint`, `/record-decision`, `/decision-sweep`,
+  `/git-flow`. MCP servers: Hugging Face Hub, Context7.
+- **Guardrails that block, not suggest.** Hooks and a git pre-commit gate refuse any agent-made
+  commit that changes logic unless the code-reviewer subagent read exactly that content
+  ([review_gate.py](https://github.com/hmnthy/threads-ai-content/blob/main/scripts/review_gate.py), ADR-0015).
+- **Decisions become machine checks.** 37 ADRs; each adds rules to a rule book of 120+ checks
+  ([invariants.toml](https://github.com/hmnthy/threads-ai-content/blob/main/docs/decisions/invariants.toml))
+  that runs on every commit and in CI (ADR-0008).
+
+The agent configuration itself is private (ADR-0027); the repo shows what it enforces.
+
 ## Contact
 
 You can reach me on [LinkedIn](https://www.linkedin.com/in/hmnthy) or by email at [hmnthy@gmail.com](mailto:hmnthy@gmail.com).
