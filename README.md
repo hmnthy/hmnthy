@@ -1,6 +1,6 @@
 # Hi, I'm Thy HUYNH 👋
 
-**Data Scientist · Machine Learning, NLP & Generative AI** · Paris area, France
+**Data Scientist · Machine Learning, NLP & Generative AI** · France
 
 ![AWS Certified Machine Learning Engineer – Associate](https://img.shields.io/badge/AWS%20Certified-ML%20Engineer%20Associate-FF9900)
 ![Available immediately](https://img.shields.io/badge/Available-immediately-2ea44f)
